@@ -6,7 +6,7 @@ I’m a full-stack engineer in Athens, Greece. I work mostly in TypeScript, from
 
 ### Featured projects
 
-All four projects are **closed source for now**. You can try the first three in your browser. Shortlist is private, so I’ve linked to a preview.
+These projects are **closed source for now**. You can try the first four in your browser. Shortlist is private, so I’ve linked to a preview.
 
 <table>
   <tr>
@@ -14,6 +14,12 @@ All four projects are **closed source for now**. You can try the first three in 
     <td><strong><a href="https://goev.gr/">GoEV.gr</a></strong> · Live site<br>
     Find chargers across Greece, check EV prices and compare running costs with petrol cars.<br>
     <sub>Python · OpenStreetMap · GitHub Actions</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://genesis.kaonis.com/"><img src="https://harry.kaonis.com/genesis/preview.jpg" alt="Aurelia in orbit in Genesis" width="100%"></a></td>
+    <td><strong><a href="https://genesis.kaonis.com/">Genesis</a></strong> · Browser game<br>
+    Move a continent, reroute a river and watch civilizations adapt. <a href="https://harry.kaonis.com/genesis/">Watch the film and read how I built the simulation.</a><br>
+    <sub>Rust · WebAssembly · React · Three.js</sub></td>
   </tr>
   <tr>
     <td align="center"><a href="https://ilioupoli.app/"><img src="https://harry.kaonis.com/assets/projects/ilioupoli.webp" alt="ilioupoli.app on mobile" width="62"></a></td>
