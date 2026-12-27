@@ -6,7 +6,7 @@ I’m a full-stack engineer in Athens, Greece. I work mostly in TypeScript, from
 
 ### Featured projects
 
-These projects are **closed source for now**. You can try the first four in your browser. Shortlist is private, so I’ve linked to a preview.
+You can try the first five in your browser. Shortlist is private, so I’ve linked to a preview. Rigged is **open source**, and the others are **closed source for now**.
 
 <table>
   <tr>
@@ -14,6 +14,12 @@ These projects are **closed source for now**. You can try the first four in your
     <td><strong><a href="https://goev.gr/">GoEV.gr</a></strong> · Live site<br>
     Find chargers across Greece, check EV prices and compare running costs with petrol cars.<br>
     <sub>Python · OpenStreetMap · GitHub Actions</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://rigged.kaonis.com/"><img src="https://harry.kaonis.com/assets/projects/rigged.webp" alt="Colourful blocks spelling HARRY in Rigged" width="100%"></a></td>
+    <td><strong><a href="https://rigged.kaonis.com/">Rigged</a></strong> · Browser game<br>
+    Type your name and a wrecking ball smashes a table of blocks, which tumble and land as your name. The ending is rigged, the physics isn’t. <a href="https://github.com/kaonis/rigged">See the code.</a><br>
+    <sub>Rust · WebAssembly · React · Three.js</sub></td>
   </tr>
   <tr>
     <td align="center"><a href="https://genesis.kaonis.com/"><img src="https://harry.kaonis.com/genesis/preview.jpg" alt="Aurelia in orbit in Genesis" width="100%"></a></td>
@@ -43,5 +49,6 @@ These projects are **closed source for now**. You can try the first four in your
 
 ### Public code
 
+- [Rigged](https://github.com/kaonis/rigged) is the source for [rigged.kaonis.com](https://rigged.kaonis.com/). The physics runs in the browser, in Rust compiled to WebAssembly.
 - [WoLy Server](https://github.com/kaonis/woly-server) lets me wake computers on different networks from my phone. The server, network agent and shared protocol are open source. The mobile app is closed source for now.
 - [Portfolio website](https://github.com/kaonis/kaonis.github.io) is the source for [harry.kaonis.com](https://harry.kaonis.com/).
