@@ -49,6 +49,7 @@ You can try the first five in your browser. Shortlist is private, so I’ve link
 
 ### Public code
 
+- [ViperBar](https://github.com/kaonis/viperbar) shows my Razer Viper V4 Pro’s battery and charging status in the Mac menu bar, Windows tray or Linux panel. The app and CLI read the mouse locally over USB or HyperSpeed. [Downloads](https://github.com/kaonis/viperbar/releases)
 - [Rigged](https://github.com/kaonis/rigged) is the source for [rigged.kaonis.com](https://rigged.kaonis.com/). The physics runs in the browser, in Rust compiled to WebAssembly.
 - [WoLy Server](https://github.com/kaonis/woly-server) lets me wake computers on different networks from my phone. The server, network agent and shared protocol are open source. The mobile app is closed source for now.
 - [Portfolio website](https://github.com/kaonis/kaonis.github.io) is the source for [harry.kaonis.com](https://harry.kaonis.com/).
